@@ -1,1 +1,2 @@
-Welcome to the OpenPraparatHelper wiki!
+* アプリケーションの使用者は次へどうぞ
+* 開発者は次へどうぞ
