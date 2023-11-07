@@ -4,7 +4,7 @@ OpenPraparatヘルパー
 ## 概要
 このアプリケーション[OepnParapart](https://github.com/A5size/OpenPraparat)の出力の解析を助けるものです。
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/9f204239-706e-412f-be72-2f55547498db)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/c6c38902-44dc-403b-9294-9ce8dec1736a)
 ![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/bf19d82a-8630-4ff7-a7cd-790630ac01ab)
 
 ## 依存要件
@@ -26,7 +26,7 @@ ScoopInstall.bat
 ```
 
 ## 最新リリース
-[V2.0.0.1](https://github.com/furaku/OpenPraparatHelper/releases/tag/v2.0.0.1)を参照してください。
+[V2.0.0.2](https://github.com/furaku/OpenPraparatHelper/releases/tag/v2.0.0.2)を参照してください。
 
 ## 詳細
 詳しくは以下を参照してください。
