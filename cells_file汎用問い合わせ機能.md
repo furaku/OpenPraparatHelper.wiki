@@ -4,10 +4,10 @@
 ## cells_fileの指定
 「ファイル指定」ボタンをクリックし、ファイル選択ダイアログにてファイルを指定してください。
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/43bf5ab4-22a6-4022-a586-b51462afbc2c)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/b7e7d2d8-8a6e-4736-af1d-787cd979fe87)
 
-## 汎用問い合わせ機能
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/c2834acb-35fc-4bc5-bdc5-4c5e56e0aab8)
+## cells_fileの汎用問い合わせ機能
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/8c221ccf-310e-4056-bdc0-69fd7630976f)
 
 ### 読み込み
 読み込むIDを指定して、「読み込み」ボタンをクリックしてください。
@@ -16,7 +16,7 @@
 * IDはカンマ「,」区切りで複数可能で、一つも指定しない場合には全ての細胞をDBに登録します。
 * 再度「読み込み」ボタンを押された場合は新しく登録されていないIDの細胞だけが追加で登録されます。
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/d0596889-61e5-4a79-a909-2686e79e49b9)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/136b44ba-76a8-4d06-b137-c047afa177fa)
 
 #### 捕捉
 cells_fileには細胞以外に光の粒子も書き出される。さらにOpenPraparatが動作中にメモリに確保されいるが存在していない領域も書き出されます。
@@ -43,12 +43,12 @@ INNER JOIN t_connection
 ON t_cell.cell_id = t_connection.cell_id
 LIMIT 100`
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/a05e4c80-2b01-4313-b522-832bb6e7e079)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/ad991837-303c-4e82-bce6-f6a3bae4a8a2)
 
 ### 問い合わせ
 結果の型とSQLを指定して、「問い合わせ」ボタンをクリックしてください。
 
-* 内部のDBから1列のデータを問い合わせ出来ます。（1行ではない）
+* 内部のDBから1列のデータを問い合わせ出来ます。（※1行ではない）
 * SQLは「SELECT」から始めることをお勧めします。
 * SQLはテーブル結合や副問い合わせも可能です。
 * SQKの種類はSqliteのものになります。
@@ -61,7 +61,7 @@ SQL例)結合している細胞の結合数を問い合わせる（但し、0個
 FROM t_connection
 GROUP BY t_connection.cell_id`
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/d2c3a350-db2b-4c59-aacc-62f665521f0e)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/357a6c8c-4294-4012-b19f-40919d9c11da)
 
 ### テーブル構成
 #### t_cell 細胞の主テーブル
