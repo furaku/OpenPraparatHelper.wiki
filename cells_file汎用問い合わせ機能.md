@@ -7,7 +7,7 @@
 ![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/b7e7d2d8-8a6e-4736-af1d-787cd979fe87)
 
 ## cells_fileの汎用問い合わせ機能
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/8c221ccf-310e-4056-bdc0-69fd7630976f)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/17573451-4d57-462d-9ea4-c7551abbdf4d)
 
 ### 読み込み
 読み込むIDを指定して、「読み込み」ボタンをクリックしてください。
@@ -16,7 +16,7 @@
 * IDはカンマ「,」区切りで複数可能で、一つも指定しない場合には全ての細胞をDBに登録します。
 * 再度「読み込み」ボタンを押された場合は新しく登録されていないIDの細胞だけが追加で登録されます。
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/136b44ba-76a8-4d06-b137-c047afa177fa)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/519c8294-5abd-4995-96a9-ab18dc58c7f1)
 
 #### 捕捉
 cells_fileには細胞以外に光の粒子も書き出される。さらにOpenPraparatが動作中にメモリに確保されいるが存在していない領域も書き出されます。
@@ -43,7 +43,7 @@ INNER JOIN t_connection
 ON t_cell.cell_id = t_connection.cell_id
 LIMIT 100`
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/ad991837-303c-4e82-bce6-f6a3bae4a8a2)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/6c6f2328-6b1a-4e99-ac28-026071051d4e)
 
 ### 問い合わせ
 結果の型とSQLを指定して、「問い合わせ」ボタンをクリックしてください。
@@ -61,7 +61,7 @@ SQL例)結合している細胞の結合数を問い合わせる（但し、0個
 FROM t_connection
 GROUP BY t_connection.cell_id`
 
-![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/357a6c8c-4294-4012-b19f-40919d9c11da)
+![image](https://github.com/furaku/OpenPraparatHelper/assets/6436617/5f4f4297-551f-4a2b-9d38-c0bb8a235c1e)
 
 ### テーブル構成
 #### t_cell 細胞の主テーブル
